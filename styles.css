@@ -1,1 +1,7 @@
 /*  your css code here. If applicable */
+p:nth-child(odd){
+	color:#00f;
+	ont-family: Arial;
+	font-size:20px;
+	background-color:#eee;
+}
